@@ -56,4 +56,4 @@
 - после нажатия кнопки “Оформить заказ” заказчику на почту приходит письмо о деталях заказа
 
 # User story map
-https://www.notion.so/User-Story-Map-962f114a0f374f129a4166ffcbab7399#696c5008027746c8b790c73a510c73e7
+![User Story Map Framework (2)](https://user-images.githubusercontent.com/90088335/217858375-3bbb8501-ccd2-476a-ac97-9de107f3e2c9.jpg)
