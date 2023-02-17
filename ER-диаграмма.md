@@ -1,1 +1,1 @@
-![Untitled](https://user-images.githubusercontent.com/90088335/219394207-fde79627-2a38-4728-997f-87cd7e1adead.png)
+![сытая капибара](https://user-images.githubusercontent.com/90088335/219614754-f01acaf5-823e-4d48-9811-39b0c2bb12c8.png)
